@@ -1,0 +1,8 @@
+# Dependencies
+flask>=3.0
+numpy>=1.24
+opencv-python>=4.8
+scikit-learn>=1.3
+scikit-image>=0.21
+scipy>=1.11
+Pillow>=10.0
